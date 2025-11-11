@@ -1,179 +1,138 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resumo: Montesquieu e Kant</title>
+    <title>Fichamento - Montesquieu e Kant</title>
     <style>
-        /* --- Reset Básico e Configuração da Página --- */
-        * {
-            box-sizing: border-box;
-        }
-
         body {
-            font-family: Georgia, 'Times New Roman', Times, serif; /* Fonte serifada para tema "Direito" */
-            line-height: 1.7;
-            background-color: #f7f7f3; /* Fundo levemente bege/cinza */
-            color: #222; /* Texto principal escuro para legibilidade */
-            margin: 0;
-            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            color: #000;
+            background: #fff;
+            width: 21cm; /* Largura aproximada do A4 para visualização */
+            margin: 0 auto; /* Centraliza na tela */
         }
 
-        /* --- Estrutura Responsiva --- */
-        .container {
-            max-width: 850px; /* Largura máxima para desktops */
-            margin: 20px auto; /* Centraliza o conteúdo */
-            padding: 15px; /* Espaçamento para telas móveis */
+        /* Configurações de Impressão */
+        @media print {
+            body {
+                width: auto; /* Remove a largura fixa na impressão */
+                margin: 0;
+            }
+            /* O usuário DEVE configurar as margens no diálogo de impressão */
         }
 
-        /* --- Cabeçalho Temático --- */
-        header {
-            background-color: #001f3f; /* Azul Marinho (cor de "Direito") */
-            color: #ffffff;
-            padding: 25px 20px;
+        h1, h2, h3 {
+            font-weight: bold;
+            color: #000;
+        }
+
+        h1 {
+            font-size: 14pt;
             text-align: center;
-            border-bottom: 5px solid #bda87f; /* Detalhe em "dourado" envelhecido */
-        }
-
-        header h1 {
-            margin: 0;
-            font-family: 'Arial', sans-serif; /* Fonte limpa para o título */
-            font-size: 2.2em;
-        }
-
-        /* --- Cartão de Conteúdo --- */
-        .card {
-            background-color: #ffffff;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            padding: 25px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            text-transform: uppercase;
+            margin-top: 3cm; /* Simula margem superior para o título */
+            margin-bottom: 2cm;
         }
 
         h2 {
-            font-family: 'Helvetica', 'Arial', sans-serif; /* Título de seção */
-            color: #001f3f; /* Azul Marinho */
-            border-bottom: 2px solid #eee;
-            padding-bottom: 8px;
-            margin-top: 0;
+            font-size: 12pt;
+            text-transform: uppercase;
+            margin-top: 1.5cm; /* Espaçamento antes de seção */
+            margin-bottom: 1cm;
         }
 
-        /* --- Elementos de Texto --- */
-        p, ul {
-            margin-bottom: 15px;
+        h3 {
+            font-size: 12pt;
+            margin-top: 1cm;
+            margin-bottom: 0.5cm;
+        }
+
+        p {
+            text-align: justify;
+            text-indent: 1.25cm; /* Recuo padrão ABNT */
+            margin-bottom: 0.5cm;
         }
 
         ul {
-            padding-left: 25px;
+            list-style-position: outside;
+            text-align: justify;
+            padding-left: 2.5cm; /* Alinha o texto da lista */
+            margin-left: 1.25cm; /* Recuo do marcador */
         }
 
         li {
-            margin-bottom: 12px;
+            margin-bottom: 0.5cm;
         }
 
-        /* Destaque temático para o 'strong' */
-        strong, b {
-            color: #001f3f;
-            font-weight: bold;
+        /* Classe para texto sem recuo, como o de referências */
+        .sem-recuo {
+            text-indent: 0;
+            margin-bottom: 0.25cm;
         }
 
-        /* Separador entre seções */
-        hr {
-            border: 0;
-            height: 1px;
-            background: #ccc;
-            margin: 30px 0;
-        }
-
-        /* --- Rodapé --- */
-        footer {
-            text-align: center;
-            margin-top: 30px;
-            font-size: 0.9em;
-            color: #777;
-        }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>⚖️ Resumo Didático: Montesquieu e Kant</h1>
-    </header>
+    <h1>Um Ensaio sobre a Filosofia do Direito, Política e Ética em Montesquieu e Kant</h1>
 
-    <main class="container">
-        <div class="card">
+    <h2>1. DADOS BIBLIOGRÁFICOS</h2>
+    <p class="sem-recuo"><strong>Autor do Ensaio:</strong> Jose Alex Peixoto de Assis</p>
+    <p class="sem-recuo"><strong>Instituição:</strong> Faculdade Raimundo Marinho</p>
+    <p class="sem-recuo"><strong>Título:</strong> Um Ensaio sobre a Filosofia do Direito, Política e Ética em Montesquieu e Kant</p>
+    <p class="sem-recuo"><strong>Obra Analisada:</strong> Artigo de Elvis Rezende Messias</p>
+    <p class="sem-recuo"><strong>Fonte da Obra Analisada:</strong> Kalagatos, v.13, n.25, p.57-69, 2016</p>
 
-            <section>
-                <h2>🎯 Objetivo do Ensaio</h2>
-                <p>O texto propõe uma reflexão sobre como o <strong>direito, a política e a ética</strong> se relacionam nas filosofias de Montesquieu e Kant. O objetivo principal é analisar como esses dois pensadores, embora ambos importantes para o Iluminismo, chegam a <strong>conceitos fundamentalmente diferentes de "liberdade"</strong>.</p>
-            </section>
+    <h2>2. INTRODUÇÃO E OBJETIVO</h2>
+    <p>O documento é um ensaio acadêmico que se situa no campo da Filosofia do Direito e da Filosofia Política. O objetivo central é analisar um artigo de Elvis Rezende Messias que realiza uma análise comparativa das perspectivas de Montesquieu (1689-1755) e Immanuel Kant (1724-1804).</p>
+    <p>O foco da comparação reside nas inter-relações entre Direito, Política e Ética, com ênfase particular na conceituação de Liberdade. O ensaio parte da premissa de Messias de que, embora distintas, essas três esferas (Direito, Política e Ética) estão profundamente entrelaçadas, pois todas tratam de noções de justiça, liberdade, convivência e felicidade.</p>
 
-            <hr>
+    <h2>3. DESENVOLVIMENTO: ANÁLISE DOS FILÓSOFOS</h2>
+    <p>O ensaio resume as contribuições dos dois pensadores, conforme apresentado por Messias.</p>
 
-            <section>
-                <h2>🇫🇷 Montesquieu: A Liberdade e o Espírito das Leis</h2>
-                <p>O ensaio apresenta Montesquieu como um pensador que usou um "método experimental" para entender a sociedade. Para ele, as leis de uma nação não são arbitrárias, mas sim o resultado de um complexo conjunto de fatores.</p>
-                <ul>
-                    <li><strong>O "Espírito Geral" das Leis:</strong> Montesquieu argumentava que as leis derivam da "natureza das coisas". Elas são influenciadas por causas concretas como:
-                        <ul>
-                            <li>O clima e a geografia do país.</li>
-                            <li>A cultura, religião e costumes do povo.</li>
-                            <li>O tipo de economia (agricultores, caçadores, etc.).</li>
-                            <li>A forma de governo.</li>
-                        </ul>
-                    </li>
-                    <li><strong>Tipos de Governo:</strong> Ele analisa a "natureza" (quem governa) e o "princípio" (a paixão que move o governo) de três formas principais:
-                        <ol>
-                            <li><strong>República:</strong> O poder está com o povo. Seu princípio é a <strong>Virtude</strong> (o amor pelo bem público acima do privado).</li>
-                            <li><strong>Monarquia:</strong> Um só governa, mas com leis fixas. Seu princípio é a <strong>Honra</strong>.</li>
-                            <li><strong>Despotismo:</strong> Um só governa por sua vontade. Seu princípio é o <strong>Medo</strong>. Montesquieu considera esta forma "corrupta por natureza".</li>
-                        </ol>
-                    </li>
-                    <li><strong>A Divisão dos Poderes:</strong> Vendo que o ser humano tem uma "tendência egoísta", Montesquieu entende que qualquer poder não vigiado tende ao abuso. Para evitar o despotismo, ele propõe a famosa <strong>divisão tripartite dos poderes</strong> (Executivo, Legislativo e Judiciário), onde um poder freia o outro.</li>
-                    <li><strong>A Liberdade em Montesquieu:</strong> Para ele, a liberdade é <strong>política e externa</strong>. Ela consiste no "direito de poder fazer tudo o que as leis de determinado regime político permitem". É uma liberdade garantida e limitada pela lei positiva (a lei do Estado).</li>
-                </ul>
-            </section>
+    <h3>3.1. As Contribuições de Montesquieu</h3>
+    <ul>
+        <li><strong>Método:</strong> Montesquieu é descrito como um pensador iluminista que aplicou um método experimental ao estudo da sociedade. Sua abordagem é relacional e contextualista.</li>
+        <li><strong>O Espírito das Leis (1748):</strong> Nesta obra, as leis não são vistas como abstratas, mas como produtos da "natureza das coisas". Elas são expressões históricas moldadas por variáveis como clima, solo, costumes, religião e forma de governo.</li>
+        <li><strong>Tipologia de Governos:</strong> Montesquieu distingue a <strong>Natureza</strong> (quem detém o poder) do <strong>Princípio</strong> (a paixão motriz que sustenta o governo).
+            <ul>
+                <li><strong>República:</strong> O poder pertence ao povo (democracia) ou parte dele (aristocracia). Seu princípio é a <strong>Virtude</strong> (supremacia do interesse público sobre o privado).</li>
+                <li><strong>Monarquia:</strong> Um só governa, mas por leis fixas. Seu princípio é a <strong>Honra</strong> (busca por reconhecimento e distinção).</li>
+                <li><strong>Despotismo:</strong> Um só governa sem leis, ao seu bel-prazer. Seu princípio é o <strong>Medo</strong>. É considerado "corrupto por natureza".</li>
+            </ul>
+        </li>
+        <li><strong>Liberdade em Montesquieu:</strong> A liberdade é definida como eminentemente <strong>político-legal</strong>. Consiste no "direito de fazer tudo o que as leis permitem". Para garantir essa liberdade e evitar o despotismo, ele propõe a separação tripartida dos poderes (Executivo, Legislativo e Judiciário), controlando a tendência egoísta dos governantes.</li>
+    </ul>
 
-            <hr>
+    <h3>3.2. As Contribuições de Kant</h3>
+    <ul>
+        <li><strong>Ética (Revolução Copernicana):</strong> Kant foca na esfera prática. Na moral, o sujeito é o legislador universal. Sua ética é descrita como formalista e deontológica, centrada no conceito de dever.</li>
+        <li><strong>Vontade Boa e Imperativo Categórico:</strong> O ponto de partida é a <strong>Vontade Boa</strong>, que age por dever, ou seja, pelo respeito à lei moral, independentemente das consequências. O princípio que rege essa vontade é o <strong>Imperativo Categórico</strong>, com fórmulas destacadas:
+            <ul>
+                <li><strong>Fórmula da Lei Universal:</strong> Agir de forma que a máxima da ação possa se tornar uma lei universal.</li>
+                <li><strong>Fórmula da Humanidade como Fim:</strong> Usar a humanidade sempre como fim, e nunca simplesmente como meio.</li>
+                <li><strong>Fórmula da Autonomia:</strong> Agir como se a máxima da ação fosse se tornar lei universal da natureza pela vontade do agente.</li>
+            </ul>
+        </li>
+        <li><strong>Direito vs. Moralidade:</strong> O ensaio destaca a distinção kantiana:
+            <ul>
+                <li><strong>Legalidade:</strong> A conformidade externa da ação com a lei. O Direito regula ações externas, pode ser coercitivo e visa a compatibilidade da liberdade de todos.</li>
+                <li><strong>Moralidade:</strong> A conformidade da ação não apenas *com* o dever, mas *por causa* do dever (a intenção é fundamental). A Moral diz respeito às máximas internas.</li>
+            </ul>
+        </li>
+        <li><strong>Liberdade em Kant:</strong> A liberdade é, acima de tudo, <strong>autonomia</strong>. É a capacidade da vontade de se autodeterminar pela lei moral que ela mesma institui racionalmente. O ensaio aponta a interdependência: a liberdade é a condição (ratio essendi) da lei moral, e a lei moral é o meio pelo qual tomamos consciência (ratio cognoscendi) da liberdade.</li>
+        <li><strong>Estado e Esclarecimento (Aufklärung):</strong> O Estado kantiano não busca a felicidade dos cidadãos, mas garantir o direito e a liberdade externa. Isso está ligado ao Esclarecimento, definido como a "saída do homem da sua menoridade self-imposta", ou seja, a capacidade de usar o próprio entendimento sem a orientação de outro.</li>
+    </ul>
 
-            <section>
-                <h2>🇩🇪 Kant: A Liberdade e o Dever da Razão</h2>
-                <p>O ensaio mostra Kant com um foco diferente. Em vez de olhar para fatores externos (como o clima), Kant foca na estrutura <strong>interna da própria razão humana</strong>.</p>
-                <ul>
-                    <li><strong>A Ética do Dever (Boa Vontade):</strong> Para Kant, a única coisa incondicionalmente boa no mundo é a <strong>"boa vontade"</strong>. Uma vontade é boa não pelo que ela conquista, mas por agir unicamente por <strong>"respeito pela lei"</strong> moral, ou seja, <strong>agir por dever</strong>.</li>
-                    <li><strong>O Imperativo Categórico:</strong> É a lei moral que a própria razão descobre. O ensaio destaca duas formulações:
-                        <ol>
-                            <li><strong>Lei Universal:</strong> "Aja de modo que a sua máxima (princípio pessoal) possa se tornar uma lei universal".</li>
-                            <li><strong>Humanidade como Fim:</strong> "Aja de modo a tratar a humanidade [...] sempre como fim e nunca apenas como meio".</li>
-                        </ol>
-                    </li>
-                    <li><strong>Direito vs. Moral:</strong> Kant faz uma distinção clara:
-                        <ul>
-                            <li><strong>Legalidade (Direito):</strong> É a conformidade <em>externa</em> da ação com a lei. Não importa sua intenção.</li>
-                            <li><strong>Moralidade (Ética):</strong> É a conformidade <em>interna</em>, fazendo a coisa certa <em>pelo</em> motivo certo (o dever). O direito é, portanto, inferior à moralidade.</li>
-                        </ul>
-                    </li>
-                    <li><strong>A Liberdade em Kant:</strong> Para ele, a liberdade é <strong>moral e interna</strong>. É a <strong>Autonomia</strong>. Não é fazer o que a lei <em>externa</em> (do Estado) permite, mas sim a capacidade do indivíduo de <em>dar a lei moral a si mesmo</em> usando a própria razão e obedecê-la. Isso é o coração do Iluminismo (Aufklärung): a coragem de usar o próprio entendimento.</li>
-                </ul>
-            </section>
-
-            <hr>
-
-            <section>
-                <h2>🔑 A Diferença Crucial (Conclusão)</h2>
-                <p>O ensaio conclui destacando a grande diferença entre os dois pensadores sobre a liberdade:</p>
-                <ul>
-                    <li><strong>Liberdade em Montesquieu:</strong> É <strong>externa e política</strong>. Depende do Estado e das leis civis. É o direito de fazer o que a lei permite.</li>
-                    <li><strong>Liberdade em Kant:</strong> É <strong>interna e moral</strong>. É a <strong>autonomia</strong> da vontade individual de seguir a lei universal da razão, independentemente (e até acima) das leis do Estado.</li>
-                </ul>
-            </section>
-
-        </div>
-    </main>
-
-    <footer>
-        <p>&copy; 2025 - Resumo Filosófico</p>
-    </footer>
+    <h2>4. CONCLUSÃO: SÍNTESE COMPARATIVA</h2>
+    <p>O ensaio conclui reiterando a atualidade de ambos os filósofos. A diferença central identificada no artigo de Messias reside no conceito de liberdade:</p>
+    <ol>
+        <li><strong>Em Montesquieu:</strong> A liberdade é <strong>externa, política e legal</strong>. É uma liberdade <em>protegida pela lei</em>, garantida por uma arquitetura institucional (separação de poderes) que limita o poder do Estado.</li>
+        <li><strong>Em Kant:</strong> A liberdade é <strong>interna, moral e autónoma</strong>. É uma liberdade <em>legisladora da lei</em> (moral), fundada na razão prática e no imperativo categórico.</li>
+    </ol>
+    <p>Em suma, Montesquieu se preocupa com as condições institucionais para a liberdade no mundo, enquanto Kant investiga os fundamentos racionais e morais da liberdade da vontade. O ensaio termina afirmando que o artigo de Messias demonstra como estas duas perspectivas, embora distintas, são complementares e fundamentais para a compreensão do estado de direito moderno.</p>
 
 </body>
 </html>
